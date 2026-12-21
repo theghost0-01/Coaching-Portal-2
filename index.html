@@ -1,19 +1,21 @@
 <!DOCTYPE html>
 <html lang="en" data-theme="dark">
+
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="theme-color" content="#0E221E" id="meta-theme-color" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0E221E" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-  <meta name="mobile-web-app-capable" content="yes" />
-  <meta name="format-detection" content="telephone=no" />
+
   <title>Evergreen Academy — Academic Portal</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet" />
-  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
-  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.js"></script>
+
   <script>
     tailwind.config = {
       theme: {
@@ -33,277 +35,122 @@
               600: '#9A722C',
             },
             holly: {
-              100: '#F9E6E7',
-              500: '#B84347',
+              100: '#F96EE7',
+              500: '#8B4347',
               600: '#942F33',
-            },
+            }
           },
           fontFamily: {
-            heading: ['"Plus Jakarta Sans"', 'system-ui', '-apple-system', 'sans-serif'],
-            sans: ['Inter', 'system-ui', '-apple-system', 'BlinkMacSystemFont', '"Segoe UI"', 'sans-serif'],
-            mono: ['ui-monospace', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', 'monospace'],
-          },
-        },
-      },
+            heading: ['Plus Jakarta Sans', 'sans-serif'],
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+            mono: ['ui-monospace', 'SFMono-Regular', 'monospace']
+          }
+        }
+      }
     };
   </script>
-  <style>
-    :root,
-    html[data-theme="dark"] {
-      color-scheme: dark;
-      --brand-accent: #D8B165;
-      --brand-accent-strong: #C49A4B;
-      --brand-accent-soft: rgba(216, 177, 101, 0.18);
-      --brand-primary: #173630;
-      --page-bg: radial-gradient(circle at 50% 0%, #16362F 0%, #0E221E 48%, #091613 100%);
-      --header-bg: rgba(11, 27, 24, 0.86);
-      --header-border: rgba(216, 177, 101, 0.16);
-      --card-bg: #122924;
-      --card-subtle: #0D1F1B;
-      --card-hover: #193831;
-      --card-border: rgba(216, 177, 101, 0.18);
-      --tile-bg: rgba(13, 31, 27, 0.78);
-      --tile-border: rgba(216, 177, 101, 0.16);
-      --input-bg: #0B1B18;
-      --input-prefix-bg: #15312B;
-      --input-border: rgba(216, 177, 101, 0.28);
-      --text-primary: #F6F3EC;
-      --text-secondary: #C1D1CB;
-      --text-muted: #8CA69E;
-      --btn-primary-bg: linear-gradient(135deg, #DDB76C 0%, #C49A4B 100%);
-      --btn-primary-text: #0C1E1A;
-      --btn-secondary-bg: #17342E;
-      --btn-secondary-text: #F2EEE5;
-      --hero-scrim: linear-gradient(to top, #122924 0%, rgba(18, 41, 36, 0.92) 36%, rgba(13, 31, 27, 0.58) 68%, rgba(10, 24, 21, 0.30) 100%);
-      --snow-stroke: #F3EFE6;
-      --modal-backdrop: rgba(4, 12, 10, 0.78);
-      --shadow-card: 0 24px 60px rgba(3, 10, 9, 0.52);
-      --success-toast-bg: #0E241E;
-      --success-toast-border: rgba(16, 185, 129, 0.55);
-      --success-toast-text: #ECFDF5;
-      --success-accent: #10B981;
-    }
 
-    html[data-theme="light"] {
+  <style>
+    HTML[data-theme="light"] {
       color-scheme: light;
       --brand-accent: #B88B38;
       --brand-accent-strong: #9A722C;
-      --brand-accent-soft: rgba(140, 122, 74, 0.24);
+      --brand-accent-soft: rgba(140, 122, 74, 0.12);
       --brand-primary: #163730;
-      --page-bg: radial-gradient(circle at 50% 0%, #FAF6EE 0%, #F2ECE0 56%, #E8E0D1 100%);
+      --page-bg: radial-gradient(circle at 50% 0%, #FFFFFF 0%, #F5F7F5 100%);
       --header-bg: rgba(252, 249, 243, 0.92);
       --header-border: rgba(23, 54, 48, 0.11);
       --card-bg: #FFFDF9;
       --card-subtle: #F5F0E5;
       --card-hover: #ECE4D4;
       --card-border: rgba(140, 122, 74, 0.24);
-      --tile-bg: #F8F4EA;
-      --tile-border: rgba(23, 54, 48, 0.12);
       --input-bg: #FFFFFF;
-      --input-prefix-bg: #F2ECE0;
-      --input-border: rgba(23, 54, 48, 0.22);
+      --input-prefix-bg: #FBEFDB;
+      --input-border: rgba(140, 122, 74, 0.28);
       --text-primary: #132A24;
       --text-secondary: #3B554E;
       --text-muted: #5C746D;
-      --btn-primary-bg: linear-gradient(135deg, #163730 0%, #214B42 100%);
+      --btn-primary-bg: linear-gradient(135deg, #163730 0%, #0E221E 100%);
       --btn-primary-text: #FDFBF7;
       --btn-secondary-bg: #EFE9DC;
       --btn-secondary-text: #142A25;
-      --hero-scrim: linear-gradient(to top, rgba(16, 37, 33, 0.96) 0%, rgba(16, 37, 33, 0.86) 38%, rgba(16, 37, 33, 0.50) 70%, rgba(16, 37, 33, 0.28) 100%);
-      --snow-stroke: #6E8F85;
-      --modal-backdrop: rgba(16, 37, 33, 0.54);
-      --shadow-card: 0 22px 50px rgba(19, 42, 36, 0.11);
-      --success-toast-bg: #FFFFFF;
-      --success-toast-border: rgba(22, 163, 74, 0.45);
-      --success-toast-text: #064E3B;
+      --hero-scrim: linear-gradient(to top, rgba(245, 247, 245, 0.98) 0%, rgba(245, 247, 245, 0.85) 45%, rgba(245, 247, 245, 0.28) 100%);
+      --snow-stroke: #5C746D;
+      --modal-backdrop: rgba(10, 24, 21, 0.65);
+      --shadow-card: 0 16px 40px rgba(16, 37, 33, 0.08);
+      --success-toast-bg: #F0FDF4;
+      --success-toast-border: #BBF7D0;
+      --success-toast-text: #166534;
       --success-accent: #16A34A;
     }
 
-    html {
-      -webkit-text-size-adjust: 100%;
-      text-size-adjust: 100%;
-      scroll-behavior: smooth;
+    HTML[data-theme="dark"] {
+      color-scheme: dark;
+      --brand-accent: #D8B165;
+      --brand-accent-strong: #C49A4B;
+      --brand-accent-soft: rgba(216, 177, 101, 0.08);
+      --brand-primary: #0E221E;
+      --page-bg: #0A1815;
+      --header-bg: rgba(14, 34, 30, 0.85);
+      --header-border: rgba(216, 177, 101, 0.12);
+      --card-bg: rgba(16, 37, 33, 0.72);
+      --card-subtle: rgba(16, 37, 33, 0.45);
+      --card-hover: rgba(23, 54, 48, 0.6);
+      --card-border: rgba(216, 177, 101, 0.18);
+      --input-bg: #0B1B18;
+      --input-prefix-bg: #15312B;
+      --input-border: rgba(216, 177, 101, 0.15);
+      --text-primary: #F6F3EC;
+      --text-secondary: #C1D1CB;
+      --text-muted: #8CA69E;
+      --btn-primary-bg: linear-gradient(135deg, #D8B165 0%, #C49A4B 100%);
+      --btn-primary-text: #0C1E1A;
+      --btn-secondary-bg: #17342E;
+      --btn-secondary-text: #F2EEE5;
+      --hero-scrim: linear-gradient(to top, #0A1815 0%, rgba(10, 24, 21, 0.85) 45%, rgba(10, 24, 21, 0.28) 100%);
+      --snow-stroke: #F3EFE6;
+      --modal-backdrop: rgba(4, 12, 10, 0.78);
+      --shadow-card: 0 24px 60px rgba(3, 10, 8, 0.65);
+      --success-toast-bg: #0E241E;
+      --success-toast-border: rgba(16, 185, 129, 0.25);
+      --success-toast-text: #ECFDF5;
+      --success-accent: #10B981;
     }
 
-    *, *::before, *::after {
+    /* Base Typography & Resets */
+    * {
       box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
     }
 
-    body {
-      background: var(--page-bg);
+    html, body {
+      min-width: 320px;
+      height: 100%;
+      height: 100dvh;
+      overflow-x: hidden;
+      background-color: var(--page-bg);
       color: var(--text-primary);
-      font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-      min-height: 100vh;
-      min-height: 100dvh;
-      overflow-x: clip;
-      overscroll-behavior-y: none;
+      font-family: var(--font-sans);
       -webkit-font-smoothing: antialiased;
       -moz-osx-font-smoothing: grayscale;
-      transition: background 0.25s ease, color 0.25s ease;
-    }
-
-    button, a, input, select, textarea {
-      -webkit-tap-highlight-color: transparent;
-      touch-action: manipulation;
-    }
-
-    input[type="text"],
-    input[type="tel"],
-    input[type="password"],
-    input[type="email"],
-    input[type="number"],
-    textarea {
-      -webkit-appearance: none;
-      appearance: none;
-    }
-
-    select.themed-input {
-      -webkit-appearance: none;
-      appearance: none;
-      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%239A722C' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
-      background-repeat: no-repeat;
-      background-position: right 0.75rem center;
-      background-size: 1rem;
-      padding-right: 2.25rem;
-    }
-
-    /* Prevent iOS Safari auto-zoom on input focus (< 16px) */
-    @media (max-width: 640px) {
-      input, select, textarea {
-        font-size: 16px !important;
-      }
-    }
-
-    /* Clean cross-OS scrollbars (Windows, macOS, Linux) */
-    * {
-      scrollbar-width: thin;
-      scrollbar-color: var(--input-border) transparent;
-    }
-    ::-webkit-scrollbar {
-      width: 6px;
-      height: 6px;
-    }
-    ::-webkit-scrollbar-track {
-      background: transparent;
-    }
-    ::-webkit-scrollbar-thumb {
-      background: var(--input-border);
-      border-radius: 9999px;
-    }
-    ::-webkit-scrollbar-thumb:hover {
-      background: var(--brand-accent-strong);
+      transition: background-color 0.3s ease, color 0.3s ease;
     }
 
     h1, h2, h3, .font-heading {
-      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      font-family: var(--font-heading);
+      letter-spacing: -0.02em;
     }
+  </style>
+</head>
 
-    #snow-canvas {
-      position: fixed;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      pointer-events: none;
-      z-index: 1;
-      -webkit-mask-image: linear-gradient(to bottom, transparent 0%, transparent 12%, rgba(0, 0, 0, 0.85) 26%, rgba(0, 0, 0, 1) 55%, rgba(0, 0, 0, 0.7) 100%);
-      mask-image: linear-gradient(to bottom, transparent 0%, transparent 12%, rgba(0, 0, 0, 0.85) 26%, rgba(0, 0, 0, 1) 55%, rgba(0, 0, 0, 0.7) 100%);
-    }
+<body>
+  <div id="app-root"></div>
+</body>
 
-    .app-shell {
-      position: relative;
-      z-index: 2;
-      transition: filter 0.24s ease;
-    }
-
-    .app-shell.bg-locked {
-      filter: blur(4px) brightness(0.86);
-      pointer-events: none;
-      user-select: none;
-    }
-
-    .themed-header {
-      background: var(--header-bg);
-      border-bottom: 1px solid var(--header-border);
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
-      padding-top: env(safe-area-inset-top);
-      padding-left: env(safe-area-inset-left);
-      padding-right: env(safe-area-inset-right);
-    }
-
-    .safe-footer {
-      padding-bottom: calc(1rem + env(safe-area-inset-bottom));
-      padding-left: max(1rem, env(safe-area-inset-left));
-      padding-right: max(1rem, env(safe-area-inset-right));
-    }
-
-    .safe-modal-root {
-      padding-top: max(1rem, env(safe-area-inset-top));
-      padding-bottom: max(1rem, env(safe-area-inset-bottom));
-      padding-left: max(1rem, env(safe-area-inset-left));
-      padding-right: max(1rem, env(safe-area-inset-right));
-      overscroll-behavior: contain;
-      -webkit-overflow-scrolling: touch;
-    }
-
-    @media (max-width: 390px) {
-      .compact-hide-xs {
-        display: none;
-      }
-      .feature-grid-2x2 {
-        gap: 0.5rem;
-      }
-    }
-
-    .themed-card {
-      background: var(--card-bg);
-      border: 1px solid var(--card-border);
-      box-shadow: var(--shadow-card);
-      color: var(--text-primary);
-    }
-
-    .themed-subtle {
-      background: var(--card-subtle);
-      border: 1px solid var(--card-border);
-    }
-
-    .feature-tile {
-      background: var(--tile-bg);
-      border: 1px solid var(--tile-border);
-    }
-
-    .feature-grid-2x2 {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 0.625rem;
-    }
-
-    .themed-option {
-      background: var(--card-subtle);
-      border: 1px solid var(--card-border);
-      transition: background 0.18s ease, border-color 0.18s ease, transform 0.18s ease;
-    }
-
-    .themed-option:hover,
-    .themed-option:focus-visible {
-      background: var(--card-hover);
-      border-color: var(--brand-accent);
-      outline: none;
-    }
-
-    .themed-option:active {
-      transform: scale(0.99);
-    }
-
-    .themed-input {
-      background: var(--input-bg);
-      border: 1px solid var(--input-border);
-      color: var(--text-primary);
-    }
-
-    .themed-input:focus {
-      outline: none;
-      border-color: var(--brand-accent-strong);
+</html>
+);
       box-shadow: 0 0 0 3px var(--brand-accent-soft);
     }
 
